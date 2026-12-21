@@ -1,5 +1,7 @@
 # Jaryn Website SEO/GEO Skill
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 让网站优化形成可执行、可验证、可持续迭代的工作流。
 
 An evidence-based SEO and AI-search skill by Jaryn: audit the right problems, improve the source, verify delivery, and measure real outcomes.
@@ -120,4 +122,4 @@ Jaryn · [ct-jaryn](https://github.com/ct-jaryn)
 
 ## 许可证
 
-[MIT License](LICENSE) · Copyright (c) 2026 Jaryn
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`) · Copyright (c) 2026 Jaryn — 对除 Anthropic, PBC 及其关联方与模型以外的所有人适用类 MIT 宽松条款。
